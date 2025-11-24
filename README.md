@@ -20,6 +20,7 @@
 |-|----------|----------|
 |1|[Анализ рынка заведений общепита города москвы](https://github.com/AlekseiVid/Analyst_Portfolio/tree/main/moscow_food)|pandas</br>numpy</br>matplotlib</br>seaborn</br>|
 |2|[Анализ полетов беспилотников в регионах РФ](https://github.com/AlekseiVid/Analyst_Portfolio/tree/main/bpla_statistics)|pandas</br>math</br>plotly</br>dash|
+|3|[AB-тестирование геймдев(Сookie Сats)](https://github.com/AlekseiVid/Analyst_Portfolio/tree/main/ab-test_games_cookie_cats)|pandas</br>seaborn</br>scipy|
 
 ## Дополнительные проекты
 
